@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.15",
+    "apexcharts": "^5.3.5",
+    "chart.js": "^4.5.1",
+    "tailwindcss": "^4.1.15"
+  },
+  "scripts": {
+    "watch:css": "npx @tailwindcss/cli -i osdecontrol/static/src/styles.css -o osdecontrol/static/dist/styles.css --watch"
+  },
+  "devDependencies": {
+    "daisyui": "^5.3.7"
+  }
+}
